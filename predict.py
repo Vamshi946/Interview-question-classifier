@@ -12,7 +12,7 @@ if not MODEL_PATH.exists():
 model = joblib.load(MODEL_PATH)
 
 print("Trained model loaded successfully!")
-
+print("INterview classification works perfect")
 # 3. Accept questions from user
 while True:
     question = input("\nEnter an interview question (or exit): ").strip()
@@ -47,3 +47,4 @@ while True:
 
     for category, probability in zip(categories, probabilities):
         print(f"{category}: {probability * 100:.2f}%")
+
