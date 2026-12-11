@@ -1,0 +1,101 @@
+question,category
+What is Python?,Python
+Explain Python decorators,Python
+What are Python generators?,Python
+Explain list comprehension,Python
+What is a Python lambda function?,Python
+Explain Python inheritance,Python
+What is polymorphism in Python?,Python
+What are Python dictionaries?,Python
+Explain Python exception handling,Python
+What is a Python iterator?,Python
+Explain Python multiprocessing,Python
+What is multithreading in Python?,Python
+Explain Python async await,Python
+What are Python modules?,Python
+Explain Python packages,Python
+What is the Python GIL?,Python
+Explain Python memory management,Python
+What is a Python class?,Python
+Explain Python objects,Python
+What is Python recursion?,Python
+Explain Python file handling,Python
+What are Python tuples?,Python
+Explain Python sets,Python
+What is Python slicing?,Python
+Explain Python context managers,Python
+What is machine learning?,Machine Learning
+Explain supervised learning,Machine Learning
+What is unsupervised learning?,Machine Learning
+Explain reinforcement learning,Machine Learning
+What is linear regression?,Machine Learning
+Explain logistic regression,Machine Learning
+What is gradient descent?,Machine Learning
+Explain model overfitting,Machine Learning
+What is underfitting?,Machine Learning
+Explain bias variance tradeoff,Machine Learning
+What is feature engineering?,Machine Learning
+Explain feature scaling,Machine Learning
+What is cross validation?,Machine Learning
+Explain decision trees,Machine Learning
+What is random forest?,Machine Learning
+Explain support vector machines,Machine Learning
+What is K means clustering?,Machine Learning
+Explain model accuracy,Machine Learning
+What is precision and recall?,Machine Learning
+Explain confusion matrix,Machine Learning
+What is hyperparameter tuning?,Machine Learning
+Explain regularization,Machine Learning
+What is model training?,Machine Learning
+Explain train test split,Machine Learning
+What is classification in machine learning?,Machine Learning
+What is generative AI?,GenAI
+Explain retrieval augmented generation,GenAI
+What is RAG?,GenAI
+Explain vector embeddings,GenAI
+What is prompt engineering?,GenAI
+Explain large language models,GenAI
+What is an LLM?,GenAI
+Explain transformer architecture,GenAI
+What is attention mechanism?,GenAI
+Explain self attention,GenAI
+What is tokenization?,GenAI
+Explain fine tuning,GenAI
+What is LoRA?,GenAI
+Explain QLoRA,GenAI
+What is LangChain?,GenAI
+Explain LangGraph,GenAI
+What is an AI agent?,GenAI
+Explain agentic AI,GenAI
+What is a vector database?,GenAI
+Explain semantic search,GenAI
+What is hallucination in LLMs?,GenAI
+Explain embedding models,GenAI
+What is context window?,GenAI
+Explain temperature in LLMs,GenAI
+What is an LLM inference?,GenAI
+What is a linked list?,DSA
+Explain binary search,DSA
+What is a stack?,DSA
+Explain queue data structure,DSA
+What is an array?,DSA
+Explain binary trees,DSA
+What is a binary search tree?,DSA
+Explain graph traversal,DSA
+What is BFS?,DSA
+Explain DFS,DSA
+What is dynamic programming?,DSA
+Explain recursion in algorithms,DSA
+What is a hash table?,DSA
+Explain sorting algorithms,DSA
+What is merge sort?,DSA
+Explain quick sort,DSA
+What is a heap?,DSA
+Explain priority queue,DSA
+What is time complexity?,DSA
+Explain space complexity,DSA
+What is Big O notation?,DSA
+Explain sliding window algorithm,DSA
+What is two pointer technique?,DSA
+Explain greedy algorithms,DSA
+What is a trie data structure?,DSA

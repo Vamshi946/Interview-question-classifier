@@ -1,0 +1,31 @@
+question,category
+How do I create a dictionary in Python?,Python
+Explain the difference between lists and tuples,Python
+How does exception handling work in Python?,Python
+What is the purpose of __init__ in Python?,Python
+How can I read a text file using Python?,Python
+Why do ML models overfit?,Machine Learning
+How does gradient descent optimize weights?,Machine Learning
+What is the difference between precision and recall?,Machine Learning
+How do we evaluate a regression model?,Machine Learning
+Why is feature normalization important?,Machine Learning
+How does retrieval improve LLM responses?,GenAI
+Why do AI agents need tools?,GenAI
+How do vector databases support RAG?,GenAI
+What is the difference between prompting and fine tuning?,GenAI
+How does an LLM generate tokens?,GenAI
+How do I reverse a linked list?,DSA
+When should I use binary search?,DSA
+How does a stack differ from a queue?,DSA
+What is the time complexity of merge sort?,DSA
+How do I traverse a binary tree?,DSA
+Good morning,Unknown
+How are you doing today?,Unknown
+What is the weather today?,Unknown
+Tell me a joke,Unknown
+What should I cook for dinner?,Unknown
+Who won the football match?,Unknown
+What is your favorite movie?,Unknown
+Book a taxi for me,Unknown
+What is the capital of France?,Unknown
+Play some music,Unknown
