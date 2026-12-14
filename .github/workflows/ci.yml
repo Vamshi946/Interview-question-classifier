@@ -29,3 +29,5 @@ jobs:
 
       - name: Run automated tests
         run: python -m pytest test/ -v
+      - name: Build Docker image
+        run: docker build -t interview-classifier:latest .
