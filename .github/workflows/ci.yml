@@ -10,6 +10,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
 
+    permissions:
+      contents: read
+      packages: write
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -29,5 +33,20 @@ jobs:
 
       - name: Run automated tests
         run: python -m pytest test/ -v
+
       - name: Build Docker image
         run: docker build -t interview-classifier:latest .
+
+      - name: Login to GitHub Container Registry
+        if: github.event_name == 'push'
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish Docker image
+        if: github.event_name == 'push'
+        run: |
+          docker tag interview-classifier:latest ghcr.io/vamshi946/interview-question-classifier:latest
+          docker push ghcr.io/vamshi946/interview-question-classifier:latest
