@@ -108,12 +108,12 @@ for question, actual, predicted in zip(
     print(f"Predicted: {predicted}")
 
 # 7. User interaction
-while True:
-    question = input("\nEnter an interview question (or exit): ")
+# while True:
+#     question = input("\nEnter an interview question (or exit): ")
 
-    if question.lower() == "exit":
-        break
+#     if question.lower() == "exit":
+#         break
 
-    prediction = model.predict([question])
+#     prediction = model.predict([question])
 
-    print("Predicted Category:", prediction[0])
+#     print("Predicted Category:", prediction[0])
