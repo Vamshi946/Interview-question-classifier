@@ -37,7 +37,7 @@ while True:
     confidence = max(probabilities)
 
     if confidence < 0.40:
-        print("\nPredicted Category: Unknown")
+        print("Note: The model is uncertain about this question.")
     else:
         print("\nPredicted Category:", prediction[0])
 
